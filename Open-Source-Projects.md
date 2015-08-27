@@ -1,0 +1,1 @@
+gives credits and information on all open source projects used in Design Explorer
