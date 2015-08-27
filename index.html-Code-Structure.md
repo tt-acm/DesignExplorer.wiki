@@ -1,0 +1,1 @@
+explains structure of code to familiarize a new developer with the project
