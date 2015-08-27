@@ -9,5 +9,5 @@ For more information, check out the following pages:
 # For Developers:  
 _intro to the project (geared towards developers)_  
 For more information, check out the following pages:  
-- _link to wiki page on open source projects_  
+- [Open Source Projects](https://github.com/tt-acm/DesignExplorer/wiki/Open-Source-Projects)  
 - _link to wiki page on index.html code structure_
