@@ -18,4 +18,4 @@ The Design Explorer interface allows you to flip back and forth between 2D and 3
   * Dropbox or Google Photos are good options
 
 ### 3D Spectacles JSON
-The 3D models for each design iteration are created and displayed using [Spectacles](https://github.com/tt-acm/Spectacles.WebViewer) has exporters for Revit and Grasshopper for Rhino. 
+The 3D models for each design iteration are created and displayed using [Spectacles](https://github.com/tt-acm/Spectacles.WebViewer) which has exporters for [Revit](https://github.com/tt-acm/Spectacles.RevitExporter) and [Grasshopper](https://github.com/tt-acm/Spectacles.GrasshopperExporter) for Rhino. 
