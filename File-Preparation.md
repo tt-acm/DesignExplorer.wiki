@@ -15,7 +15,7 @@ The Design Explorer interface allows you to flip back and forth between 2D and 3
 * Images may be .jpg, .png, or .bmp file types
 * The image size should be large enough to fill the canvas
 * Images must be hosted somewhere online with an accessible URL.  
-  * Dropbox or Google Photos are good options
+  * Dropbox
 
 ### 3D Spectacles JSON
 The 3D models for each design iteration are created and displayed using [Spectacles](https://github.com/tt-acm/Spectacles.WebViewer) which has exporters for [Revit](https://github.com/tt-acm/Spectacles.RevitExporter) and [Grasshopper](https://github.com/tt-acm/Spectacles.GrasshopperExporter) for Rhino. 
