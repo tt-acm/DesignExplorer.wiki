@@ -1,7 +1,7 @@
 Populating the Design Explorer interface relies on 3 items.  A structured CSV file, 2D images, and 3D Spectacles JSON files.  The latter two are optional.
 
 ### CSV File
-The Comma Separated Value (CSV) file is what populates the interface with each design iteration within the design space.  The formatting of the file is key:
+The Comma Separated Value (CSV) file is what populates the interface with each design iteration within the design space.  The top row of the CSV file should be used only for naming and tagging each type of data.  The subsequent rows should each represent a single design iteration per row. The formatting of the file should follow these tags:
 * Top Row: Tagged titles to specify what data gets displayed where in the interface.  Using the following prefixes to distinguish the type of data each column contains.
   * Names: (For naming each design iteration) 'name:'
   * Inputs: 'in:'
@@ -18,3 +18,4 @@ The Design Explorer interface allows you to flip back and forth between 2D and 3
   * Dropbox or Google Photos are good options
 
 ### 3D Spectacles JSON
+The 3D models for each design iteration are created and displayed using Spectacles.  [Spectacles](https://github.com/tt-acm/Spectacles.WebViewer) has exporters for Revit and Grasshopper for Rhino. 
