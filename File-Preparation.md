@@ -12,9 +12,9 @@ The Comma Separated Value (CSV) file is what populates the interface with each d
 
 ### 2D Images
 The Design Explorer interface allows you to flip back and forth between 2D and 3D representations of each design iteration.  The 2D images are used in the image grid to allow for sorting by input types and ratings.  
-*Images may be .jpg, .png, or .bmp file types
-*The image size should be large enough to fill the canvas
-*Images must be hosted somewhere online with an accessible URL.  
-  *Dropbox or Google Photos are good options
+* Images may be .jpg, .png, or .bmp file types
+* The image size should be large enough to fill the canvas
+* Images must be hosted somewhere online with an accessible URL.  
+  * Dropbox or Google Photos are good options
 
 ### 3D Spectacles JSON
