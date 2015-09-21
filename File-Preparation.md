@@ -3,7 +3,7 @@ Populating the Design Explorer interface relies on 3 items.  A structured CSV fi
 ### CSV File
 The Comma Separated Value (CSV) file is what populates the interface with each design iteration within the design space.  The formatting of the file is key:
 * Top Row: Tagged titles to specify what data gets displayed where in the interface
-* * Inputs: Should be tagged with the prefix 'in:'
+  * Inputs: Should be tagged with the prefix 'in:'
 
 
 ### 2D Images
