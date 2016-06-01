@@ -6,8 +6,8 @@ The Comma Separated Value (CSV) file is what populates the interface with each d
   * Names: (For naming each design iteration) 'name:'
   * Inputs: 'in:'
   * Outputs: 'out:'
-  * 2D Images: (a full url to each image) 'img:'
-  * 3D Images: (a full url to each Spectacles JSON file) 'threeD:'
+  * 2D Images: (a full url to each image) 'img'
+  * 3D Images: (a full url to each Spectacles JSON file) 'threeD'
 
 
 ### 2D Images
